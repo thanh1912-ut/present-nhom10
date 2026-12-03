@@ -1,0 +1,60 @@
+{
+  "model": "xlstm",
+  "pred_len": 720,
+  "seed": 2,
+  "params_trainable": 291032,
+  "best_epoch": 2,
+  "best_val_mse": 0.5259116426787792,
+  "best_val_mae": 0.5057437262069878,
+  "test_mse": 0.588912598672195,
+  "test_mae": 0.5487959483822908,
+  "train_seconds": 153.76,
+  "checkpoint_path": "/kaggle/working/time_couserwork/checkpoints/xlstm_H720_seed2/best.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse": 0.6553798061446761,
+      "val_mse": 0.5393273466572281,
+      "val_mae": 0.5112288492025093,
+      "lr": 0.00025,
+      "epoch_seconds": 32.89,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.5668769893203403,
+      "val_mse": 0.5259116426787792,
+      "val_mae": 0.5057437262069878,
+      "lr": 0.000125,
+      "epoch_seconds": 30.493,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.5460871724984422,
+      "val_mse": 0.5276091948424506,
+      "val_mae": 0.5067054490485867,
+      "lr": 6.25e-05,
+      "epoch_seconds": 29.915,
+      "is_best": false
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.5368623914755402,
+      "val_mse": 0.5283915827143406,
+      "val_mae": 0.5061917408392343,
+      "lr": 3.125e-05,
+      "epoch_seconds": 30.739,
+      "is_best": false
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.532445214548787,
+      "val_mse": 0.5285644969426675,
+      "val_mae": 0.5072756563621852,
+      "lr": 1.5625e-05,
+      "epoch_seconds": 29.678,
+      "is_best": false
+    }
+  ]
+}

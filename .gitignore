@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+/runs/
+data/
+*.pt
+*.pt.tmp
+.ipynb_checkpoints/
+.DS_Store
+.ruff_cache/
+checkpoints/*
+!checkpoints/.gitkeep
+logs/*
+!logs/.gitkeep

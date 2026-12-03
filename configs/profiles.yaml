@@ -1,0 +1,60 @@
+defaults:
+  seq_len: 96
+  label_len: 48
+  pred_len: 96
+  num_features: 14
+  stamp_dim: 5
+  dropout: 0.15
+  use_norm: true
+
+profiles:
+  lstm:
+    arch: lstm
+    hidden_size: 140
+    num_layers: 2
+    temporal_rank: 16
+  xlstm:
+    arch: xlstm
+    d_model: 128
+    num_heads: 4
+    mlstm_proj_factor: 2
+    slstm_mlp_hidden: 144
+    conv_kernel: 4
+    temporal_rank: 16
+  transformer:
+    arch: transformer
+    d_model: 96
+    n_heads: 4
+    e_layers: 2
+    d_layers: 1
+    d_ff: 208
+  spxlstm:
+    arch: spxlstm
+    patch_len: 16
+    patch_stride: 8
+    d_model: 112
+    num_heads: 4
+    mlstm_proj_factor: 2
+    slstm_mlp_hidden: 120
+    freq_modes: 16
+    temporal_rank: 22
+    ns_rank: 8
+    phase_ctx_dim: 16
+    phase_hidden: 32
+  smoke_tiny:
+    arch: spxlstm
+    seq_len: 32
+    label_len: 16
+    pred_len: 16
+    patch_len: 8
+    patch_stride: 4
+    d_model: 16
+    num_heads: 2
+    mlstm_proj_factor: 2
+    slstm_mlp_hidden: 24
+    freq_modes: 8
+    temporal_rank: 8
+    ns_rank: 4
+    phase_ctx_dim: 8
+    phase_hidden: 16
+    dropout: 0.0
